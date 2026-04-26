@@ -1,0 +1,18 @@
+File / Folder,Purpose (Junior Tester Explanation)
+.gitignore,"Tells Git which files/folders to ignore (like node_modules, .env, coverage reports). Prevents committing unnecessary or secret files."
+.env.example,Template for environment variables. Copy it to .env and fill in your settings.
+package.json,"Lists all project dependencies and scripts (npm test, npm test:watch, etc.)."
+tsconfig.json,TypeScript compiler configuration. Tells TypeScript how to understand and compile our code.
+jest.config.js,"Configuration for Jest. Tells Jest to use TypeScript, where to find tests, and how to run them."
+README.md,This file — explains the whole framework.
+src/,Main source folder containing all our test code.
+src/config/environment.ts,Loads .env file and provides BASE_URL and other config values to the tests.
+src/utils/apiClient.ts,"Clean wrapper around Axios. Used to make GET, POST, PUT, DELETE requests. Includes helpful logging."
+src/utils/dataGenerator.ts,"Uses Faker to generate realistic fake data (users, posts, etc.). Can be used in any test."
+src/utils/mockHelpers.ts,Helper to easily create and start the mock server (MSW).
+src/utils/testUtils.ts,Reusable helper functions like expectApiSuccess() to keep tests clean and readable.
+src/mocks/handlers.ts,Default mock responses using MSW. You can add or override these in individual tests.
+src/setupTests.ts,Runs automatically before all tests. Good place for global setup.
+src/tests/,Folder where all your actual test files live (.test.ts files).
+src/tests/example-api.test.ts,Example test file using JSONPlaceholder (good starting template).
+src/tests/swapi-*.test.ts,"Example test files for the Star Wars SWAPI (people, planets, starships, root)."

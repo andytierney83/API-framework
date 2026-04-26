@@ -1,0 +1,6 @@
+Command,Description
+npm test,Run all tests
+npm test -- --watch,Run tests in interactive watch mode
+npm test -- --coverage,Generate coverage report
+npm test -- src/tests/swapi-people.test.ts,Run only one test file
+DEBUG=true npm test,Enable request/response logging
